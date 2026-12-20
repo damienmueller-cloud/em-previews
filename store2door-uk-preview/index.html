@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Store2Door UK × LR London</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="preview-ribbon" role="banner">
+    <span class="ribbon-dot"></span>
+    <span><strong>PREVIEW</strong> · Store2Door UK × LR London · Design preview, checkout not enabled</span>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Store2Door UK Home">
+        <span class="brand-main">STORE2DOOR UK</span>
+        <span class="brand-x">× LR LONDON</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-btn" data-jump-brand="all">All (39)</button>
+        <button class="nav-btn" data-jump-brand="lr-london">LR London (27)</button>
+        <button class="nav-btn" data-jump-brand="store2door">British Heritage (12)</button>
+        <button class="nav-btn" data-jump-cat="Footwear">Footwear</button>
+        <button class="nav-btn" data-jump-cat="Jackets &amp; Outerwear">Outerwear</button>
+      </nav>
+      <button class="bag-trigger" id="bagTrigger" aria-label="Open Bag">
+        <span>Bag</span>
+        <span class="bag-count" id="bagCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">NEW STOREFRONT · LONDON EDITORIAL</p>
+          <h1>British Heritage Meets <em>LR London</em></h1>
+          <p class="hero-lead">Store2Door UK’s 12 curated British heritage pieces alongside the new 27-piece LR London apparel and footwear range, with sizes for every garment and shoe.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-jump-brand="lr-london">Explore LR London (27)</button>
+            <button class="btn btn-outline" data-jump-brand="store2door">Shop Heritage Catalogue (12)</button>
+          </div>
+          <div class="hero-stats">
+            <div><strong>39</strong><span>Total Products</span></div>
+            <div><strong>187</strong><span>Size Options</span></div>
+            <div><strong>UK 6–12</strong><span>All Footwear Sizes</span></div>
+            <div><strong>XS–XXL / 28"–38"</strong><span>Apparel &amp; Denim</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="monogram-frame">
+            <div class="monogram-corner tl"></div>
+            <div class="monogram-corner tr"></div>
+            <div class="monogram-corner bl"></div>
+            <div class="monogram-corner br"></div>
+            <p class="monogram-top">EST. LONDON · PRIVATE LABEL</p>
+            <div class="monogram-mark">LR</div>
+            <div class="monogram-word">LONDON</div>
+            <div class="monogram-rule"></div>
+            <p class="monogram-caption">J01–J04 Outerwear · C01–C04 Chinos<br>D01–D04 Denim · G01–G06 Graphic Tees<br>Heavyweight Fleece &amp; Leather Footwear</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections-strip">
+      <div class="wrap strip-grid">
+        <div class="strip-card" data-jump-brand="store2door">
+          <p class="kicker">STORE2DOOR UK · 12 PIECES</p>
+          <h3>Store2Door UK Heritage</h3>
+          <p>Waxed outerwear, white leather trainers, leather holdall, cashmere, chronograph watch, fine china, and British pantry classics.</p>
+          <span class="strip-link">Filter Heritage →</span>
+        </div>
+        <div class="strip-card strip-card-dark" data-jump-brand="lr-london">
+          <p class="kicker">LR LONDON · 27 PIECES</p>
+          <h3>LR London Collection</h3>
+          <p>Heavyweight hoodies, crewnecks, tees, knitwear, tailored tracksuits, J01–J04 jackets, C01–C04 chinos, D01–D04 denim, G01–G06 graphic tees, and leather &amp; platform sneakers.</p>
+          <span class="strip-link">Filter LR London →</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogue-section" id="catalogue">
+      <div class="wrap">
+        <div class="catalogue-header">
+          <div>
+            <p class="kicker">COMPLETE PRODUCT RANGE</p>
+            <h2>Shop the Collection</h2>
+          </div>
+          <div class="search-sort">
+            <input type="search" id="searchInput" placeholder="Search style code, garment, or piece..." aria-label="Search products">
+            <select id="sortSelect" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="brand">Sort: Brand (LR London First)</option>
+              <option value="price-asc">Sort: Price Low to High</option>
+              <option value="price-desc">Sort: Price High to Low</option>
+              <option value="az">Sort: A – Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="brand-tabs" id="brandTabs" role="tablist">
+            <button class="tab is-active" data-brand="all">All Products <span>39</span></button>
+            <button class="tab" data-brand="lr-london">LR London <span>27</span></button>
+            <button class="tab" data-brand="store2door">Store2Door UK <span>12</span></button>
+          </div>
+          <div class="cat-pills" id="catPills"></div>
+        </div>
+
+        <p class="results-meta" id="resultsMeta"></p>
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="brand-main">STORE2DOOR UK <span class="brand-x">× LR LONDON</span></div>
+        <p class="muted small">Store design preview. Checkout is not enabled.</p>
+      </div>
+      <p class="muted small">December 2026</p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close product details">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-media" id="modalMedia"></div>
+        <div class="modal-body">
+          <p class="kicker" id="modalKicker"></p>
+          <h2 id="modalTitle"></h2>
+          <div class="modal-price-row" id="modalPriceRow"></div>
+          <div class="modal-desc" id="modalDesc"></div>
+          <div class="modal-size-block" id="modalSizeBlock">
+            <div class="size-head">
+              <span class="size-label" id="modalSizeLabel">Select Size</span>
+              <span class="size-hint" id="modalSizeHint"></span>
+            </div>
+            <div class="size-grid" id="modalSizeGrid"></div>
+          </div>
+          <button class="btn btn-primary btn-full" id="modalAddBtn">Add to Bag</button>
+          <p class="modal-footnote" id="modalFootnote"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden>
+    <aside class="drawer" role="dialog" aria-modal="true" aria-label="Bag">
+      <div class="drawer-head">
+        <h3>Bag</h3>
+        <button class="modal-close" id="drawerClose" aria-label="Close bag">&times;</button>
+      </div>
+      <div class="drawer-body" id="drawerBody"></div>
+      <div class="drawer-foot" id="drawerFoot"></div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
