@@ -18,3 +18,24 @@
 .wv .biz-url{font-weight:900;color:var(--ac);text-decoration:underline;text-underline-offset:3px}
 .wv .biz-url.is-text{color:var(--muted);text-decoration:none;font-weight:700}
 .wv .wv-hero .crumbs{margin-bottom:14px}
+/* Added 20 Dec 2026: more projects and official logos */
+.wv .biz-logo.plate-hardyard{background:#171717;padding:14px 22px}
+.wv .biz-logo.plate-dark{background:#0e0e0e;padding:26px 26px}
+.wv .biz-logo .lockup{display:flex;align-items:center;justify-content:center;gap:12px;max-width:100%}
+.wv .biz-logo a .lockup{display:flex}
+.wv .biz-logo .lockup img{width:64px;height:64px;max-height:64px;flex:none;object-fit:contain}
+.wv .biz-logo .lockup-text{font-weight:800;font-size:1.55rem;line-height:1.1;color:#12102b;text-align:left}
+.wv .biz-logo .lockup-text small,.wv .biz-logo .wordmark small{display:block;font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-top:3px;color:#6b5a1e}
+.wv .biz-logo .wordmark{display:block}
+.wv .biz-logo .wordmark small{background:none;-webkit-text-fill-color:currentColor}
+.wv .biz-logo .wordmark.brand-firstpick{color:#0f2a44;background:none;-webkit-text-fill-color:#0f2a44;font-size:2.1rem}
+.wv .biz-logo .wordmark.brand-firstpick small{color:#2a9d8f;letter-spacing:.14em}
+.wv .biz-logo .wordmark.brand-wmm{color:#12102b;background:none;-webkit-text-fill-color:#12102b;font-size:1.9rem}
+.wv .biz-logo .wordmark.brand-wmm small{color:#4b4a68;letter-spacing:.06em;text-transform:none;font-size:.85rem;font-weight:600}
+.wv .biz-logo .wordmark.brand-furbaby{font-size:clamp(1.5rem,3.4vw,2rem)}
+.wv .biz-logo.plate-bella{background:#0b1020}
+.wv .biz-logo.plate-bella .lockup-text{font-family:Georgia,"Times New Roman",serif;font-weight:700;color:#fff;font-size:1.7rem}
+.wv .biz-logo.plate-bella .lockup-text small{color:#f2c14e;letter-spacing:.22em}
+.wv .biz-logo.plate-firstpick{background:#0d1f2d}
+.wv .biz-logo .wordmark.brand-firstpick{color:#fff;-webkit-text-fill-color:#fff}
+.wv .biz-logo .wordmark.brand-firstpick small{color:#a8e6dc;letter-spacing:.04em;font-weight:500}
