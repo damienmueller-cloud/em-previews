@@ -39,3 +39,9 @@
 .wv .biz-logo.plate-firstpick{background:#0d1f2d}
 .wv .biz-logo .wordmark.brand-firstpick{color:#fff;-webkit-text-fill-color:#fff}
 .wv .biz-logo .wordmark.brand-firstpick small{color:#a8e6dc;letter-spacing:.04em;font-weight:500}
+/* Added 20 Dec 2026 (round 3): Reflect AI wordmark as on reflectai.com.au, First Pick FP icon */
+.wv .biz-logo.plate-reflect{background:#080807}
+.wv .biz-logo .wordmark.brand-reflect{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;letter-spacing:1px;color:#f0ece4;background:none;-webkit-text-fill-color:#f0ece4;font-size:2.6rem}
+.wv .biz-logo .wordmark.brand-reflect .ra{color:#c9a96e;-webkit-text-fill-color:#c9a96e}
+.wv .biz-logo.plate-firstpick .lockup img{width:60px;height:60px;max-height:60px;border-radius:12px;box-shadow:0 0 0 1px rgba(255,255,255,.12)}
+.wv .biz-logo.plate-firstpick .wordmark{text-align:left}
